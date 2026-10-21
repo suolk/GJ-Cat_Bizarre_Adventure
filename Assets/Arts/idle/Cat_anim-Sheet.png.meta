@@ -3,7 +3,7 @@ guid: ae376d096933cf0408143dfdfaf03066
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
-  serializedVersion: 12
+  serializedVersion: 13
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -113,12 +113,12 @@ TextureImporter:
       name: Cat_anim-Sheet_0
       rect:
         serializedVersion: 2
-        x: 3
-        y: 74
-        width: 24
-        height: 20
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 6
+        y: 64
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -134,12 +134,12 @@ TextureImporter:
       name: Cat_anim-Sheet_1
       rect:
         serializedVersion: 2
-        x: 35
-        y: 74
-        width: 24
-        height: 20
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 38
+        y: 64
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -155,12 +155,12 @@ TextureImporter:
       name: Cat_anim-Sheet_2
       rect:
         serializedVersion: 2
-        x: 67
-        y: 74
-        width: 24
-        height: 20
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 70
+        y: 64
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -176,12 +176,12 @@ TextureImporter:
       name: Cat_anim-Sheet_3
       rect:
         serializedVersion: 2
-        x: 99
-        y: 74
-        width: 24
-        height: 20
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 102
+        y: 64
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -197,12 +197,12 @@ TextureImporter:
       name: Cat_anim-Sheet_4
       rect:
         serializedVersion: 2
-        x: 3
-        y: 42
-        width: 24
-        height: 20
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 6
+        y: 32
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -218,12 +218,12 @@ TextureImporter:
       name: Cat_anim-Sheet_5
       rect:
         serializedVersion: 2
-        x: 35
-        y: 42
-        width: 24
-        height: 20
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 38
+        y: 32
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -239,12 +239,12 @@ TextureImporter:
       name: Cat_anim-Sheet_6
       rect:
         serializedVersion: 2
-        x: 67
-        y: 42
-        width: 24
-        height: 20
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 70
+        y: 32
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -260,12 +260,12 @@ TextureImporter:
       name: Cat_anim-Sheet_7
       rect:
         serializedVersion: 2
-        x: 99
-        y: 42
-        width: 24
-        height: 20
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 102
+        y: 32
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -281,12 +281,12 @@ TextureImporter:
       name: Cat_anim-Sheet_8
       rect:
         serializedVersion: 2
-        x: 3
-        y: 10
-        width: 24
-        height: 20
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 5
+        y: 0
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -302,12 +302,12 @@ TextureImporter:
       name: Cat_anim-Sheet_9
       rect:
         serializedVersion: 2
-        x: 35
-        y: 10
-        width: 24
-        height: 20
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 37
+        y: 0
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -323,12 +323,12 @@ TextureImporter:
       name: Cat_anim-Sheet_10
       rect:
         serializedVersion: 2
-        x: 67
-        y: 10
-        width: 24
-        height: 20
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 74
+        y: 0
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -336,6 +336,27 @@ TextureImporter:
       bones: []
       spriteID: 6bb6b7155d953db4c9e5fe5ec031eab3
       internalID: 1663902171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat_anim-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 0
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 589120a7bf3b6584b997f662cc5537f0
+      internalID: 676928409
       vertices: []
       indices: 
       edges: []
@@ -354,6 +375,7 @@ TextureImporter:
       Cat_anim-Sheet_0: 902112704
       Cat_anim-Sheet_1: -801608067
       Cat_anim-Sheet_10: 1663902171
+      Cat_anim-Sheet_11: 676928409
       Cat_anim-Sheet_2: -146791623
       Cat_anim-Sheet_3: -1052182477
       Cat_anim-Sheet_4: 54618786
